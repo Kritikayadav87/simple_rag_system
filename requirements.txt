@@ -1,0 +1,5 @@
+pyPDF2
+chromadb 
+openai 
+sentence-transformers
+python-dotenv
